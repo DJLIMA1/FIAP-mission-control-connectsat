@@ -2,5 +2,5 @@ Murillo Lima de Carvalho - RM570156
 Augusto de Souza Avila - RM570839
 Modalidade: Dupla
 
-GitHub: PENDENTE_DE_LINK
+GitHub: https://github.com/DJLIMA1/FIAP-mission-control-connectsat
 YouTube: https://youtu.be/VTKnRreQ7Gk
