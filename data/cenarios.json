@@ -1,0 +1,17 @@
+{
+  "normal": {
+    "descricao": "Operacao nominal com bateria suficiente e latencia aceitavel."
+  },
+  "bateria_baixa": {
+    "descricao": "Bateria abaixo de 20%, ativando modo economia."
+  },
+  "latencia_alta": {
+    "descricao": "Latencia elevada afetando clientes de comunicacao via satelite."
+  },
+  "throughput_baixo": {
+    "descricao": "Throughput do feixe abaixo do esperado."
+  },
+  "temperatura_critica": {
+    "descricao": "Temperatura acima do limite seguro do transponder."
+  }
+}
